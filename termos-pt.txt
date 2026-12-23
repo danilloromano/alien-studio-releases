@@ -1,0 +1,48 @@
+﻿TERMOS DE USO DO ALIEN STUDIO
+
+Última atualização: 23 de dezembro de 2026
+© 2026 Danillo Felipe Romano. Todos os direitos reservados.
+
+Ao instalar ou usar o Alien Studio (o "app"), você concorda com estes termos. Se não concordar, não instale nem use o app.
+
+1. LICENÇA DE USO
+Danillo Felipe Romano, autor do Alien Studio (o "autor"), concede a você uma licença gratuita, pessoal, não exclusiva e intransferível para instalar e usar o app nos seus computadores, para fins pessoais ou profissionais, incluindo a produção de músicas comerciais. O app é licenciado, não vendido.
+
+2. O QUE NÃO É PERMITIDO
+Sem autorização por escrito do autor, você não pode:
+a) copiar, distribuir, vender, alugar, emprestar ou sublicenciar o app, nem disponibilizá-lo para download em outro lugar;
+b) descompilar, desmontar, extrair o código ou fazer engenharia reversa do app, exceto na medida em que a lei permitir expressamente;
+c) modificar o app ou criar produtos derivados a partir do seu código, interface, ilustrações, modelos de amplificadores e pedais, presets ou loops;
+d) extrair os sons, presets ou loops do app para distribuí-los ou vendê-los como produto próprio (usá-los dentro das suas músicas é permitido);
+e) remover ou alterar avisos de direitos autorais, créditos ou licenças;
+f) usar o nome, o logotipo ou a identidade visual do Alien Studio de forma que sugira ligação com o autor.
+
+3. PROPRIEDADE
+O app, incluindo código, interface, ilustrações, modelos de som, presets, loops, nome e logotipo, pertence ao autor e é protegido pela Lei de Direitos Autorais (Lei 9.610/98) e pela Lei de Software (Lei 9.609/98). Todos os direitos não concedidos expressamente nestes termos são reservados.
+
+4. SUAS MÚSICAS
+Tudo o que você cria com o app (projetos, gravações, mixagens e arquivos exportados) é seu. Você pode usar, publicar e vender suas músicas livremente, inclusive com os instrumentos, a bateria, os loops e os timbres do app, sem pagar nada e sem precisar dar crédito.
+
+5. COMPONENTES DE TERCEIROS
+O app inclui software de código aberto e gravações de terceiros, cada um sob a sua própria licença, listados na tela Sobre / Créditos. Nada nestes termos restringe os direitos que essas licenças dão a você sobre esses componentes.
+
+6. MARCAS DE TERCEIROS
+Os amplificadores, pedais e timbres do app são modelos próprios, com nomes descritivos. O Alien Studio não tem ligação com fabricantes de equipamentos nem com artistas, e não é endossado por eles. Marcas citadas pertencem aos seus donos.
+
+7. PRIVACIDADE
+O app não coleta nem envia seus dados pessoais, projetos ou gravações. Ele consulta o GitHub periodicamente para verificar se existe uma versão nova, o que expõe ao GitHub o endereço IP do seu computador. Os relatos de erro só são enviados se você mesmo abrir e enviar o relato, que é aberto no seu navegador.
+
+8. ATUALIZAÇÕES
+O app pode baixar e instalar atualizações automaticamente. Estes termos valem também para as atualizações. O autor pode mudar, suspender ou encerrar o app ou qualquer função a qualquer momento.
+
+9. SEM GARANTIA
+O app é oferecido gratuitamente, "no estado em que se encontra", sem garantia de qualquer tipo, expressa ou implícita, incluindo de funcionamento sem erros, de adequação a um fim específico ou de compatibilidade com seu equipamento. Faça cópias de segurança dos seus projetos.
+
+10. LIMITAÇÃO DE RESPONSABILIDADE
+Na máxima medida permitida pela lei, o autor não responde por danos indiretos, perda de dados, de projetos, de gravações, de lucros ou de oportunidades decorrentes do uso ou da impossibilidade de uso do app. Nada nestes termos exclui direitos que a lei garante ao consumidor e que não possam ser afastados por contrato.
+
+11. ENCERRAMENTO
+A licença termina automaticamente se você descumprir estes termos. Nesse caso, você deve parar de usar o app e apagar as cópias que tiver. As seções 3, 4, 9, 10 e 12 continuam valendo depois do encerramento.
+
+12. ALTERAÇÕES E LEI APLICÁVEL
+O autor pode atualizar estes termos; a versão em vigor fica na tela Sobre / Créditos do app e na página de download. Continuar usando o app depois de uma alteração significa aceitar a nova versão. Estes termos são regidos pelas leis da República Federativa do Brasil. Se houver divergência entre as traduções, vale a versão em português.

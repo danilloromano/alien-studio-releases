@@ -1,0 +1,48 @@
+ALIEN STUDIO TERMS OF USE
+
+Last updated: December 23, 2026
+© 2026 Danillo Felipe Romano. All rights reserved.
+
+By installing or using Alien Studio (the "app"), you agree to these terms. If you do not agree, do not install or use the app.
+
+1. LICENSE
+Danillo Felipe Romano, the author of Alien Studio (the "author"), grants you a free, personal, non-exclusive, non-transferable license to install and use the app on your computers, for personal or professional purposes, including producing commercial music. The app is licensed, not sold.
+
+2. WHAT IS NOT ALLOWED
+Without the author's written permission, you may not:
+a) copy, distribute, sell, rent, lend or sublicense the app, or make it available for download anywhere else;
+b) decompile, disassemble, extract the code of or reverse engineer the app, except to the extent the law expressly allows;
+c) modify the app or create derivative products from its code, interface, artwork, amplifier and pedal models, presets or loops;
+d) extract the app's sounds, presets or loops to distribute or sell them as your own product (using them in your music is allowed);
+e) remove or change copyright notices, credits or licenses;
+f) use the Alien Studio name, logo or visual identity in a way that suggests a connection with the author.
+
+3. OWNERSHIP
+The app, including its code, interface, artwork, sound models, presets, loops, name and logo, belongs to the author and is protected by copyright law. All rights not expressly granted in these terms are reserved.
+
+4. YOUR MUSIC
+Everything you create with the app (projects, recordings, mixes and exported files) is yours. You may use, publish and sell your music freely, including with the app's instruments, drums, loops and tones, without paying anything and without having to give credit.
+
+5. THIRD-PARTY COMPONENTS
+The app includes open-source software and third-party recordings, each under its own license, listed on the About / Credits screen. Nothing in these terms restricts the rights those licenses give you over those components.
+
+6. THIRD-PARTY TRADEMARKS
+The app's amplifiers, pedals and tones are original models with descriptive names. Alien Studio is not affiliated with or endorsed by any equipment maker or artist. Any trademarks mentioned belong to their owners.
+
+7. PRIVACY
+The app does not collect or send your personal data, projects or recordings. It periodically checks GitHub for a new version, which exposes your computer's IP address to GitHub. Error reports are only sent if you open and submit the report yourself, in your browser.
+
+8. UPDATES
+The app may download and install updates automatically. These terms also apply to updates. The author may change, suspend or discontinue the app or any feature at any time.
+
+9. NO WARRANTY
+The app is provided free of charge, "as is", without warranty of any kind, express or implied, including error-free operation, fitness for a particular purpose or compatibility with your equipment. Keep backups of your projects.
+
+10. LIMITATION OF LIABILITY
+To the fullest extent permitted by law, the author is not liable for indirect damages or for loss of data, projects, recordings, profits or opportunities arising from the use of, or inability to use, the app. Nothing in these terms excludes consumer rights that the law guarantees and that cannot be waived by contract.
+
+11. TERMINATION
+The license ends automatically if you breach these terms. In that case, you must stop using the app and delete any copies you have. Sections 3, 4, 9, 10 and 12 survive termination.
+
+12. CHANGES AND GOVERNING LAW
+The author may update these terms; the current version is on the app's About / Credits screen and on the download page. Continuing to use the app after a change means you accept the new version. These terms are governed by the laws of the Federative Republic of Brazil. If the translations differ, the Portuguese version prevails.
